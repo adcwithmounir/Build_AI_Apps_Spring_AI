@@ -1,0 +1,32 @@
+# Java / Spring Boot build output
+*.class
+target/
+build/
+out/
+bin/
+
+# React / Node
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+
+# Secrets: API keys come from environment variables only
+.env
+.env.*
+*.local.yml
+*.local.properties
+
+# Local data (vector store files, uploads)
+data/
+uploads/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
