@@ -47,7 +47,7 @@ Each folder holds the complete app at the end of that episode, so you can start 
 
 ## ▶️ Run it
 
-Requirements: a JDK (version given in each episode), Node.js, and API keys for the model providers used in the
+Requirements: **Java 25**, Node.js, and API keys for the model providers used in the
 episode (**Anthropic** for chat, **OpenAI** for embeddings, images, audio and moderation). Keys are read from
 environment variables, never written in the code:
 
