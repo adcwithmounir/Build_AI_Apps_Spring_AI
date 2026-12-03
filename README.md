@@ -14,7 +14,7 @@ Viewers are expected to know Spring Boot already: the series goes straight to Sp
 
 | # | Episode | Code | Status |
 |:-:|---|---|:-:|
-| 0 | What Is Spring AI | — (no code) | 🔜 |
+| 0 | What Is Spring AI | — (no code) | ✅ |
 | 1 | Getting Started | `SpringAI_1_Getting_Started/` | ✅ |
 | 2 | The Chat Client API | `SpringAI_2_Chat_Client_API/` | 🔜 |
 | 3 | Advisors | `SpringAI_3_Advisors/` | 🔜 |
