@@ -1,0 +1,13 @@
+body { font-family: system-ui, sans-serif; background: #f4f6fb; color: #1d2333; }
+main { max-width: 760px; margin: 32px auto; display: flex; flex-direction: column; gap: 12px; }
+input, textarea { font: inherit; padding: 10px; border: 1px solid #c5cbe0; border-radius: 8px; }
+button { font: inherit; padding: 8px 16px; border: 0; border-radius: 8px; background: #2f6fde; color: white; cursor: pointer; }
+.course { display: flex; justify-content: space-between; align-items: center; background: white; padding: 10px 14px; border-radius: 8px; }
+.bobby { white-space: pre-wrap; background: #fff8e1; border-left: 6px solid #ffc93c; padding: 16px; border-radius: 8px; }
+nav { display: flex; justify-content: center; gap: 8px; margin-top: 24px; }
+select { font: inherit; padding: 10px; border: 1px solid #c5cbe0; border-radius: 8px; }
+.actions { display: flex; gap: 8px; }
+.guide { display: flex; align-items: center; gap: 8px; }
+.tokens { text-align: right; color: #5b6478; font-size: 14px; }
+.right { color: #15803d; font-weight: bold; }
+.why { color: #5b6478; font-style: italic; }
