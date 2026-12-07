@@ -20,7 +20,7 @@ Viewers are expected to know Spring Boot already: the series goes straight to Sp
 | 3 | Advisors | [`SpringAI_3_Advisors/`](SpringAI_3_Advisors) | ✅ |
 | 4 | Prompts | [`SpringAI_4_Prompts/`](SpringAI_4_Prompts) | ✅ |
 | 5 | Structured Output | [`SpringAI_5_Structured_Output/`](SpringAI_5_Structured_Output) | ✅ |
-| 6 | Multimodality | `SpringAI_6_Multimodality/` | 🔜 |
+| 6 | Multimodality | [`SpringAI_6_Multimodality/`](SpringAI_6_Multimodality) | ✅ |
 | 7 | Models | `SpringAI_7_Models/` | 🔜 |
 | 8 | Memory | `SpringAI_8_Memory/` | 🔜 |
 | 9 | Tool Calling | `SpringAI_9_Tool_Calling/` | 🔜 |
