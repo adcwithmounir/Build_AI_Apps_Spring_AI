@@ -1,0 +1,94 @@
+import { useEffect, useMemo, useState } from 'react'
+
+const API = 'http://localhost:8080/api'
+
+export default function StudentChat() {
+  const [courses, setCourses] = useState([])
+  const [courseId, setCourseId] = useState('')
+  const [question, setQuestion] = useState('')
+  const [answer, setAnswer] = useState('')
+  const [guide, setGuide] = useState(false)
+  const [photo, setPhoto] = useState(null)
+  const [similar, setSimilar] = useState(null)
+  const preview = useMemo(() => photo && URL.createObjectURL(photo), [photo])
+
+  useEffect(() => {
+    fetch(`${API}/courses`).then(response => response.json()).then(setCourses)
+  }, [])
+
+  function send(path) {
+    return fetch(`${API}/tutor/${courseId}/${path}`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ text: question, guide }),
+    })
+  }
+
+  async function ask() {
+    setAnswer('Bobby is thinking...')
+    const found = await (await send('similar')).text()
+    setSimilar(found ? JSON.parse(found) : null)
+    const response = await send('ask')
+    setAnswer(await response.text())
+  }
+
+  async function askLive() {
+    setAnswer('')
+    const response = await send('stream')
+    const reader = response.body.getReader()
+    const decoder = new TextDecoder()
+    while (true) {
+      const { done, value } = await reader.read()
+      if (done) break
+      setAnswer(previous => previous + decoder.decode(value, { stream: true }))
+    }
+  }
+
+  async function askAboutPhoto() {
+    setAnswer('Bobby is looking at your photo...')
+    const form = new FormData()
+    form.append('text', question)
+    form.append('guide', guide)
+    form.append('photo', photo)
+    const response = await fetch(`${API}/tutor/${courseId}/photo`, { method: 'POST', body: form })
+    setAnswer(await response.text())
+  }
+
+  return (
+    <main>
+      <h1>Study with Bobby</h1>
+
+      <h2>Ask Bobby</h2>
+      <select value={courseId} onChange={e => setCourseId(e.target.value)}>
+        <option value="">Choose a course</option>
+        {courses.map(course => (
+          <option key={course.id} value={course.id}>{course.title}</option>
+        ))}
+      </select>
+      <textarea value={question} onChange={e => setQuestion(e.target.value)} placeholder="Your question" rows={3} />
+      <input type="file" accept="image/png,image/jpeg,image/gif,image/webp,application/pdf"
+        onChange={e => setPhoto(e.target.files[0])} />
+      {photo?.type.startsWith('image/') && <img className="photo" src={preview} alt="My exercise" />}
+      {photo?.type === 'application/pdf' && (
+        <iframe className="sheet" src={preview + '#toolbar=0&view=FitH'} title="My homework sheet" />
+      )}
+      <label className="guide">
+        <input type="checkbox" checked={guide} onChange={e => setGuide(e.target.checked)} />
+        Guide me step by step (no final answer)
+      </label>
+      <div className="actions">
+        <button onClick={ask}>Ask</button>
+        <button onClick={askLive}>Ask live</button>
+        <button onClick={askAboutPhoto} disabled={!photo}>Ask about my photo</button>
+      </div>
+
+      {similar && (
+        <p className="similar">
+          A classmate asked something close: "{similar.text}"
+          ({Math.round(similar.score * 100)}% similar)
+        </p>
+      )}
+      {answer && <p className="bobby">{answer}</p>}
+    </main>
+  )
+}
