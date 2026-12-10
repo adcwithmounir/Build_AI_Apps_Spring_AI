@@ -24,7 +24,7 @@ Viewers are expected to know Spring Boot already: the series goes straight to Sp
 | 7 | Models: Chat, Embeddings and Images | [`SpringAI_7_Models_Chat_Embeddings_And_Images/`](SpringAI_7_Models_Chat_Embeddings_And_Images) | ✅ |
 | 8 | Models: Audio, Moderation and Decisions | [`SpringAI_8_Models_Audio_Moderation_And_Decisions/`](SpringAI_8_Models_Audio_Moderation_And_Decisions) | ✅ |
 | 9 | Memory | [`SpringAI_9_Memory/`](SpringAI_9_Memory) | ✅ |
-| 10 | Tool Calling | `SpringAI_10_Tool_Calling/` | 🔜 |
+| 10 | Tool Calling | [`SpringAI_10_Tool_Calling/`](SpringAI_10_Tool_Calling) | ✅ |
 | 11 | MCP Clients | `SpringAI_11_MCP_Clients/` | 🔜 |
 | 12 | MCP Servers | `SpringAI_12_MCP_Servers/` | 🔜 |
 | 13 | RAG: Loading Your Documents | `SpringAI_13_RAG_Loading_Documents/` | 🔜 |
