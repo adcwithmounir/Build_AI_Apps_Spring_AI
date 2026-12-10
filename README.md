@@ -22,7 +22,7 @@ Viewers are expected to know Spring Boot already: the series goes straight to Sp
 | 5 | Structured Output | [`SpringAI_5_Structured_Output/`](SpringAI_5_Structured_Output) | ✅ |
 | 6 | Multimodality | [`SpringAI_6_Multimodality/`](SpringAI_6_Multimodality) | ✅ |
 | 7 | Models: Chat, Embeddings and Images | [`SpringAI_7_Models_Chat_Embeddings_And_Images/`](SpringAI_7_Models_Chat_Embeddings_And_Images) | ✅ |
-| 8 | Models: Audio, Moderation and Decisions | `SpringAI_8_Models_Audio_Moderation_Decisions/` | 🔜 |
+| 8 | Models: Audio, Moderation and Decisions | [`SpringAI_8_Models_Audio_Moderation_And_Decisions/`](SpringAI_8_Models_Audio_Moderation_And_Decisions) | ✅ |
 | 9 | Memory | `SpringAI_9_Memory/` | 🔜 |
 | 10 | Tool Calling | `SpringAI_10_Tool_Calling/` | 🔜 |
 | 11 | MCP Clients | `SpringAI_11_MCP_Clients/` | 🔜 |
