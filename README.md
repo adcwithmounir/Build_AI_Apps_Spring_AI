@@ -27,7 +27,7 @@ Viewers are expected to know Spring Boot already: the series goes straight to Sp
 | 10 | Tool Calling | [`SpringAI_10_Tool_Calling/`](SpringAI_10_Tool_Calling) | ✅ |
 | 11 | MCP Clients | [`SpringAI_11_MCP_Clients/`](SpringAI_11_MCP_Clients) | ✅ |
 | 12 | MCP Servers | [`SpringAI_12_MCP_Servers/`](SpringAI_12_MCP_Servers) | ✅ |
-| 13 | RAG: Loading Your Documents | `SpringAI_13_RAG_Loading_Documents/` | 🔜 |
+| 13 | RAG: Loading Your Documents | [`SpringAI_13_RAG_Loading_Your_Documents/`](SpringAI_13_RAG_Loading_Your_Documents) | ✅ |
 | 14 | RAG: Answering from Your Documents | `SpringAI_14_RAG_Answering/` | 🔜 |
 | 15 | Model Evaluation | `SpringAI_15_Model_Evaluation/` | 🔜 |
 | 16 | Observability | `SpringAI_16_Observability/` | 🔜 |
@@ -56,6 +56,10 @@ environment variables, never written in the code:
 export ANTHROPIC_API_KEY=...
 export OPENAI_API_KEY=...     # from the episodes that need it
 export BOBBY_MCP_KEY=...      # from episode 12: the key other apps send to Bobby's MCP server
+
+# from episode 13: PostgreSQL with pgvector (the vector store and Bobby's session memory)
+docker run -it --rm --name postgres -p 5432:5432 \
+  -e POSTGRES_USER=postgres -e POSTGRES_PASSWORD=postgres pgvector/pgvector
 
 cd SpringAI_1_Getting_Started/backend
 ./mvnw spring-boot:run        # http://localhost:8080
