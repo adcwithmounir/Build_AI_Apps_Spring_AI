@@ -28,7 +28,7 @@ Viewers are expected to know Spring Boot already: the series goes straight to Sp
 | 11 | MCP Clients | [`SpringAI_11_MCP_Clients/`](SpringAI_11_MCP_Clients) | ✅ |
 | 12 | MCP Servers | [`SpringAI_12_MCP_Servers/`](SpringAI_12_MCP_Servers) | ✅ |
 | 13 | RAG: Loading Your Documents | [`SpringAI_13_RAG_Loading_Your_Documents/`](SpringAI_13_RAG_Loading_Your_Documents) | ✅ |
-| 14 | RAG: Answering from Your Documents | `SpringAI_14_RAG_Answering/` | 🔜 |
+| 14 | RAG: Answering from Your Documents | [`SpringAI_14_RAG_Answering_From_Your_Documents/`](SpringAI_14_RAG_Answering_From_Your_Documents) | ✅ |
 | 15 | Model Evaluation | `SpringAI_15_Model_Evaluation/` | 🔜 |
 | 16 | Observability | `SpringAI_16_Observability/` | 🔜 |
 | 17 | Development-time Services and Testing | `SpringAI_17_Dev_Services_And_Testing/` | 🔜 |
