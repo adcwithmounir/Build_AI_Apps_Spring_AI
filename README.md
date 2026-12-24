@@ -31,7 +31,7 @@ Viewers are expected to know Spring Boot already: the series goes straight to Sp
 | 14 | RAG: Answering from Your Documents | [`SpringAI_14_RAG_Answering_From_Your_Documents/`](SpringAI_14_RAG_Answering_From_Your_Documents) | ✅ |
 | 15 | Model Evaluation | [`SpringAI_15_Model_Evaluation/`](SpringAI_15_Model_Evaluation) | ✅ |
 | 16 | Observability | [`SpringAI_16_Observability/`](SpringAI_16_Observability) | ✅ |
-| 17 | Development-time Services and Testing | `SpringAI_17_Dev_Services_And_Testing/` | 🔜 |
+| 17 | Development-time Services and Testing | [`SpringAI_17_Dev_Services_And_Testing/`](SpringAI_17_Dev_Services_And_Testing) | ✅ |
 | 18 | Building Effective Agents | `SpringAI_18_Building_Effective_Agents/` | 🔜 |
 
 ✅ Available · 🔜 Coming soon
@@ -57,9 +57,11 @@ export ANTHROPIC_API_KEY=...
 export OPENAI_API_KEY=...     # from the episodes that need it
 export BOBBY_MCP_KEY=...      # from episode 12: the key other apps send to Bobby's MCP server
 
-# from episode 13: PostgreSQL with pgvector (the vector store and Bobby's session memory)
+# episodes 13 to 16: PostgreSQL with pgvector (the vector store and Bobby's session memory)
 docker run -it --rm --name postgres -p 5432:5432 \
   -e POSTGRES_USER=postgres -e POSTGRES_PASSWORD=postgres pgvector/pgvector
+
+# from episode 17: nothing to start by hand, only Docker running (backend/compose.yaml starts PostgreSQL and Zipkin)
 
 cd SpringAI_1_Getting_Started/backend
 ./mvnw spring-boot:run        # http://localhost:8080
