@@ -32,7 +32,7 @@ Viewers are expected to know Spring Boot already: the series goes straight to Sp
 | 15 | Model Evaluation | [`SpringAI_15_Model_Evaluation/`](SpringAI_15_Model_Evaluation) | ✅ |
 | 16 | Observability | [`SpringAI_16_Observability/`](SpringAI_16_Observability) | ✅ |
 | 17 | Development-time Services and Testing | [`SpringAI_17_Dev_Services_And_Testing/`](SpringAI_17_Dev_Services_And_Testing) | ✅ |
-| 18 | Building Effective Agents | `SpringAI_18_Building_Effective_Agents/` | 🔜 |
+| 18 | Building Effective Agents | [`SpringAI_18_Building_Effective_Agents/`](SpringAI_18_Building_Effective_Agents) | ✅ |
 
 ✅ Available · 🔜 Coming soon
 
